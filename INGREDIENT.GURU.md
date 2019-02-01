@@ -1,0 +1,1 @@
+This project exists to encourage better eating habits through a little bit of social competition and collaboration.
