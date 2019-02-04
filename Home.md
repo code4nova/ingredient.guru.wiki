@@ -16,14 +16,24 @@ The first baseline this project needs is data about food items that are consider
 
 ## Cost-Location Data
 
-To assist users in designing the most cost effective recipes, one needs to know the cost of food.  In particular, the produce within their reach.
+To assist users in designing the most cost effective recipes, one needs to know the cost of food.  In particular, the produce within their reach.  At this time, there appear to be few to no external APIs available to leverage for pricing updates, so this project may have to resort to building that data through the empowerment of users to gather said data through mobile applications.
 
 ## User Preference Data
 
+Data points about what folk prefer to eat, whether for taste or texture or specific benefit, is not going to exist anywhere else, in all likelihood.  We will allow our users to specify these.
+
 ## User Health Data
+
+While there is a great deal of scientific research out there, our ability to examine molecular biochemistry is relatively new, and is far from having completed its task in telling us precisely which nutrients are best and in which combinations. And, at this time, those of us working on this project are not up to the task of trying to decide which studies to choose over others, when they ever offer data sets.
 
 ## Imputed Research Data
 
+Instead, we're going to approach this from the other side, by becoming the source of data that might aide others in research.  Those who opt in, while still anonymous to us and to each other, can track their food consumption and various health markers that can be easily measured, and we will store these.  When the data balloons sufficiently, analysis could be done to see which nutrient and nutrient combinations lend themselves to either positive or negative trends in individual health.
+
+This can inform later versions of this project, but may also inspire a few scientists to embark on more pointed researched based on hints gathered here.
+
 ## Recipe Data
+
+Our recipe data is the only data produced by users that we intend to share liberally, specifically because that's what we hope will be the driving force in crowd-sourcing healthier eating.  A recipe is little more than a relationship between specific ingredients in specific amounts against which specific actions were taken.
 
 # The Indexes
