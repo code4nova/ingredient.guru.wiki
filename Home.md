@@ -26,7 +26,7 @@ To quoth https://www.urbandictionary.com/define.php?term=min%2Fmax, this term is
 
 Here, however, the weaknesses that need minimizing are those where an ingredient's cost is high, and taste and texture aren't particularly appreciable, and whose strengths are naturally the opposite.  While it is not likely there'll ever be a truly min/maxed recipe produced, due to regional and personal tastes, this project expect that semi-competitive crowd-sourcing bent on taste, cost, and health will produce some particularly successful culinary inventions that double as health products.
 
-## Nutritional Data
+## [[Nutritional Data]]
 
 The first baseline this project needs is data about food items that are considered ingredients (not final products, though there are some items, like processed sugar or flour, that may be considered a gray area) and their nutritional content.  Their content are effectively their stats, used in determining if they are desirable on the grounds of taste or nutritional health.
 
