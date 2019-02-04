@@ -1,14 +1,30 @@
 Welcome to the ingredient.guru wiki!  This project has as its baseline a semi-subversive intent to get people to health healthier, enjoy it more, and spend less doing it, all by leveraging a technique often observed in online gaming: 'min/maxing.'  If it happens to lower medical bills along the way, that might have been icing on the cake (except for the probability that the icing isn't too good for any of us.)  Further, if this becomes the platform for other food and nutrition related applications, all the better.
 
-# Min/Maxing
+# Distribution Model
 
-To quoth https://www.urbandictionary.com/define.php?term=min%2Fmax, this term is usually used in the context of roleplaying games, to min/max refers to the act of designing a character in such a way that one minimizes its weaknesses and maximizes its strengths.
+This project begins as a matter of civic hacking among a handful of individuals devoting free time to its production.  Should it be well crafted, the usage of this project by others will shore it up into the product and service it is intended to become.
 
-Here, however, the weaknesses that need minimizing are those where an ingredient's cost is high, and taste and texture aren't particularly appreciable, and whose strengths are naturally the opposite.  While it is not likely there'll ever be a truly min/maxed recipe produced, due to regional and personal tastes, this project expect that semi-competitive crowd-sourcing bent on taste, cost, and health will produce some particularly successful culinary inventions that double as health products.
+## Application Nodes
+
+To encourage usage, this project is being crafted as a freely-distributed open source service that can be installed easily on any server of modest means, anticipating that there will be many local nodes.
+
+## Finances
+
+That said, servers are not usually free.  Servers usually cost money, and maintainers of servers like to be able to eat every once in a while.  For these reasons, despite this being a freely distributed application, it would make sense for most installations to charge small user fees for its use, just to keep the thing running and justify someone's time in keeping it that way.  Running a small server is not particularly expensive, but any modest community that engages with a server node with enthusiasm, or any larger community with only modest interest could still easily overwhelm a free or inexpensive server.
+
+## Caveats
+
+Part of the intent behind this project isn't just to encourage people to eat better, but to encourage them to contribute data to that end AND to contribute data in ways that might help nutritional health research.  That's not nothing, and if there's to be a fee for the use of the application, it would be kind to offer discounts in any billing cycle for the contribution of data other than the recipes themselves.
 
 # Data
 
 This project relies heavily on data, some of which is quite solidly measured, some of which changes on a regular basis (such as cost,) and some of which is amassed through usage by individuals are vary greatly from region to region.
+
+## Min/Maxing
+
+To quoth https://www.urbandictionary.com/define.php?term=min%2Fmax, this term is usually used in the context of roleplaying games, to min/max refers to the act of designing a character in such a way that one minimizes its weaknesses and maximizes its strengths.
+
+Here, however, the weaknesses that need minimizing are those where an ingredient's cost is high, and taste and texture aren't particularly appreciable, and whose strengths are naturally the opposite.  While it is not likely there'll ever be a truly min/maxed recipe produced, due to regional and personal tastes, this project expect that semi-competitive crowd-sourcing bent on taste, cost, and health will produce some particularly successful culinary inventions that double as health products.
 
 ## Nutritional Data
 
